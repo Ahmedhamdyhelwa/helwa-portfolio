@@ -472,9 +472,10 @@ section { padding: 90px 0; }
 .roas-banner .fine { color: rgba(255,248,230,.62); font-size: .78rem; margin-top: 12px; position: relative; }
 
 .cases-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px; margin-top: 44px;
 }
+@media (max-width: 760px) { .cases-grid { grid-template-columns: 1fr; } }
 .case-card {
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-1);
@@ -497,8 +498,8 @@ section { padding: 90px 0; }
 .case-context span:first-child::before { content: none; }
 
 .case-main {
-  font-family: var(--font-num); font-size: 2.2rem; font-weight: 700;
-  color: var(--ink); line-height: 1.1; letter-spacing: -1.5px;
+  font-family: var(--font-num); font-size: 2.6rem; font-weight: 800;
+  color: var(--emerald); text-shadow: 0 0 22px rgba(34, 197, 94, .35); line-height: 1.1; letter-spacing: -1.5px;
 }
 .case-main-label { color: var(--ink-3); font-size: .88rem; margin-bottom: 16px; }
 .case-rows { border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 10px; }
